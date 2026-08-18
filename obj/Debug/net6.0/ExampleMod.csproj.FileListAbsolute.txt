@@ -1,0 +1,4 @@
+C:\Users\death\Desktop\Juego Assets y cosas\tModLoader-1.4.5\tModLoader-1.4.5\ExampleMod\obj\Debug\net6.0\ExampleMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\death\Desktop\Juego Assets y cosas\tModLoader-1.4.5\tModLoader-1.4.5\ExampleMod\obj\Debug\net6.0\ExampleMod.AssemblyInfoInputs.cache
+C:\Users\death\Desktop\Juego Assets y cosas\tModLoader-1.4.5\tModLoader-1.4.5\ExampleMod\obj\Debug\net6.0\ExampleMod.AssemblyInfo.cs
+C:\Users\death\Desktop\Juego Assets y cosas\tModLoader-1.4.5\tModLoader-1.4.5\ExampleMod\obj\Debug\net6.0\ExampleMod.csproj.CoreCompileInputs.cache
